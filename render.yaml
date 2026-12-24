@@ -1,0 +1,27 @@
+# Render Blueprint for CloudWise Backend (Free Tier Only)
+services:
+  - type: web
+    name: cloudwise-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ROLL_NO
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        sync: false
+      - key: EVALUATOR_EMAIL
+        value: evaluator@abes.ac.in
+      - key: EVALUATOR_PASSWORD
+        value: CloudWise@2026
+      - key: USE_LOCAL_MOCK_DB
+        value: "false"
