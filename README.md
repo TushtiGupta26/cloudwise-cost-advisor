@@ -2,9 +2,9 @@
 
 ## 1. Project Overview
 - **Project Name:** CloudWise
-- **Student Name:** `[YOUR FULL NAME]`
-- **University Roll Number:** `[YOUR FULL ROLL NUMBER — ending in 52]`
-- **Section:** `[CSE 1 / CSE 2 / CSE 3 / CSE AIML / CSE DS]`
+- **Student Name:** Tushti Gupta
+- **University Roll Number:** 2500320101252
+- **Section:** CSE 3
 - **Problem Chosen:** Problem 2 — CloudWise (Service-Model & Cost Advisor)
 - **Summary (≤ 15 words):** Advises startups on cloud models, simulated ABES pricing, and 24-hour elastic scaling.
 
@@ -135,16 +135,13 @@ curl -X POST https://<your-backend-url>/api/estimate \
 ---
 
 ## 7. Important Links
-- **Live Frontend Demo:** `[ADD YOUR VERCEL / NETLIFY URL]`
-- **Backend `/health`:** `[ADD YOUR RENDER /health URL]`
-- **Public GitHub Repo:** `[ADD YOUR GITHUB REPO URL]`
-- **Demo Video (2–3 min):** `[ADD YOUR UNLISTED YOUTUBE / DRIVE LINK]`
-- **Viva Logic Guide:** [`LOGIC_EXPLANATION.md`](LOGIC_EXPLANATION.md)
+- **Live Frontend Demo:** https://cloudwise-cost-advisor-1hwk.vercel.app
+- **Backend `/health`:** https://cloudwise-cost-advisor.onrender.com/health
+- **Public GitHub Repo:** https://github.com/TushtiGupta26/cloudwise-cost-advisor
+- **Demo Video (2–3 min):** https://drive.google.com/file/d/1cTkJT8NwoCUXXmE6juSW7ElXJKd0J_3h/view?usp=sharing
+
 
 ---
 
 ## 8. Declaration
 This project is my own individual work completed within the 48-hour hackathon window, and I understand and can explain every file, formula, and rule in this repository.
-
-**AI Tools Used:**
-- `[PLACEHOLDER: List the AI tool(s) used and what you used them for — e.g., "Used Antigravity / Gemini for scaffolding boilerplate, reviewing edge-case formulas, and drafting README documentation. All logic verified manually and tested with unit tests."]`
